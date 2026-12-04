@@ -1,7 +1,7 @@
 {
-  "generado": "2026-11-25T23:13:33+00:00",
+  "generado": "2026-12-04T05:28:28+00:00",
   "origen": "Ofertas",
-  "total": 285,
+  "total": 286,
   "ofertas": [
     {
       "id": "1gme477",
@@ -5478,6 +5478,26 @@
       "cierre": "",
       "link": "https://recruiting.managementsolutions.com/VerOfertas.aspx?num=91",
       "alta": "2026-11-25"
+    },
+    {
+      "id": "1wh0s7x",
+      "empresa": "Citi",
+      "puesto": "Banking, Corporate Banking, Full Time Analyst, Madrid - Spain, 2027",
+      "descripcion": "Analista a tiempo completo en el equipo de Corporate Banking de Citi en Madrid; tras una formación inicial en Londres, se integra en el equipo de Madrid realizando análisis financiero, modelización de flujos de caja, análisis de crédito/riesgo y estructuración de operaciones.",
+      "tipo": [
+        "Programa",
+        "Empleo"
+      ],
+      "sector": [
+        "Finanzas"
+      ],
+      "ciudad": [
+        "Madrid",
+        "España"
+      ],
+      "cierre": "",
+      "link": "https://jobs.citi.com/job/madrid/banking-corporate-banking-full-time-analyst-madrid-spain-2027/287/103387916304",
+      "alta": "2026-12-04"
     }
   ]
 }
